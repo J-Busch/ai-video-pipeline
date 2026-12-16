@@ -1,0 +1,43 @@
+node_modules/
+.venv/
+.env
+__pycache__/
+*.pyc
+.hyperframes/
+.DS_Store
+
+# Local binaries (OS-specific; users download or use FFmpeg fallback)
+bin/deep-filter
+bin/deep-filter.exe
+
+# Ignore raw footage, personal projects, generated media, caches, and renders by default
+recordings/*
+!recordings/.gitkeep
+projects/*
+!projects/.gitkeep
+assets/broll/*
+!assets/broll/.gitkeep
+assets/music/*
+!assets/music/.gitkeep
+
+# Prevent accidentally committing large or third-party media outside bundled CC0 starter SFX
+*.mp4
+*.MP4
+*.mkv
+*.MKV
+*.mov
+*.MOV
+*.webm
+*.WEBM
+*.wav
+*.WAV
+*.mp3
+*.MP3
+*.m4a
+*.M4A
+!assets/sfx/starter_chime.wav
+!assets/sfx/starter_soft_whoosh.wav
+!assets/sfx/starter_ui_click.wav
+!assets/sfx/starter_ui_pop.wav
+!assets/sfx/fs_816261_broomstick_whoosh_2_soft_low_okm1.mp3
+!assets/sfx/fs_878245_ui_bubble_pop.mp3

@@ -1,0 +1,9 @@
+[project]
+name = "ai-video-pipeline"
+version = "0.1.0"
+description = "Local CPU-friendly transcription, ingest, jump-cutting, audio mixing, and asset search helpers for AI-driven video editing"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "faster-whisper>=1.1.0",
+    "numpy>=2.0.0",
+]

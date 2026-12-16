@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "fs_816261_broomstick_whoosh_2_soft_low_okm1",
+      "path": "assets/sfx/fs_816261_broomstick_whoosh_2_soft_low_okm1.mp3",
+      "category": "sfx",
+      "duration_sec": 0.474,
+      "tags": [
+        "low",
+        "sfx",
+        "soft",
+        "transition",
+        "whoosh"
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "freesound:816261 (Sadiquecat) https://freesound.org/people/Sadiquecat/sounds/816261/",
+      "notes": "Soft low transition whoosh (CC0)"
+    },
+    {
+      "id": "fs_878245_ui_bubble_pop",
+      "path": "assets/sfx/fs_878245_ui_bubble_pop.mp3",
+      "category": "sfx",
+      "duration_sec": 0.242,
+      "tags": [
+        "app",
+        "bloop",
+        "bubble",
+        "dialog",
+        "gui",
+        "interface",
+        "menu",
+        "pop"
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "freesound:878245 (Qvantor) https://freesound.org/people/Qvantor/sounds/878245/",
+      "notes": "UI Bubble Pop (CC0)"
+    },
+    {
+      "id": "starter_chime",
+      "path": "assets/sfx/starter_chime.wav",
+      "category": "sfx",
+      "duration_sec": 0.65,
+      "tags": [
+        "chime",
+        "starter",
+        "success",
+        "ui"
+      ],
+      "license": "CC0-1.0",
+      "source": "synthesized-starter",
+      "notes": "Synthesized gentle UI chime"
+    },
+    {
+      "id": "starter_soft_whoosh",
+      "path": "assets/sfx/starter_soft_whoosh.wav",
+      "category": "sfx",
+      "duration_sec": 0.45,
+      "tags": [
+        "soft",
+        "starter",
+        "transition",
+        "whoosh"
+      ],
+      "license": "CC0-1.0",
+      "source": "synthesized-starter",
+      "notes": "Synthesized soft transition whoosh"
+    },
+    {
+      "id": "starter_ui_click",
+      "path": "assets/sfx/starter_ui_click.wav",
+      "category": "sfx",
+      "duration_sec": 0.06,
+      "tags": [
+        "click",
+        "starter",
+        "subtle",
+        "ui"
+      ],
+      "license": "CC0-1.0",
+      "source": "synthesized-starter",
+      "notes": "Synthesized tactile UI click"
+    },
+    {
+      "id": "starter_ui_pop",
+      "path": "assets/sfx/starter_ui_pop.wav",
+      "category": "sfx",
+      "duration_sec": 0.12,
+      "tags": [
+        "pop",
+        "starter",
+        "ui"
+      ],
+      "license": "CC0-1.0",
+      "source": "synthesized-starter",
+      "notes": "Synthesized subtle UI pop"
+    }
+  ]
+}

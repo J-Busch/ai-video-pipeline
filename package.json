@@ -1,0 +1,16 @@
+{
+  "name": "ai-video-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first, prompt-iterated AI video editing pipeline powered by OBS Studio, FFmpeg, faster-whisper, and HyperFrames",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "hf": "hyperframes"
+  },
+  "dependencies": {
+    "hyperframes": "^0.10.35"
+  }
+}

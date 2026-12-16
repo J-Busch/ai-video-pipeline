@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <!-- Uncomment after prep/cut to load word-level captions synchronously (no fetch()):
+    <script src="{{MEDIA_PREFIX}}captions_data.js"></script>
+    -->
+    <style>
+      /* Neutral 9:16 vertical baseline — customize per STYLE_GUIDE.md and brief.md */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body,
+      #root {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000000;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      #root {
+        position: relative;
+      }
+
+      .clip {
+        position: absolute;
+      }
+
+      /* Dual-layout default: screen on top, presenter webcam below */
+      #screen-video {
+        left: 0;
+        top: 140px;
+        width: 1080px;
+        height: 900px;
+        object-fit: cover;
+        z-index: 10;
+      }
+
+      #screen-video.full-frame {
+        inset: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: contain;
+      }
+
+      #webcam-video {
+        left: 0;
+        top: 1040px;
+        width: 1080px;
+        height: 880px;
+        object-fit: cover;
+        z-index: 10;
+      }
+
+      #webcam-video.full-frame {
+        inset: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="{{COMPOSITION_ID}}"
+      data-start="0"
+      data-duration="{{DURATION}}"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Swap voice_clean.wav -> final_mix.wav after Step 5 (tools/audio_mix.py),
+           and screen.mp4/webcam.mp4 -> screen_cut.mp4/webcam_cut.mp4 after Step 4 (tools/cut.py) -->
+{{MEDIA_CLIPS}}
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["{{COMPOSITION_ID}}"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

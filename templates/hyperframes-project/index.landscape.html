@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <!-- Uncomment after prep/cut to load word-level captions synchronously (no fetch()):
+    <script src="{{MEDIA_PREFIX}}captions_data.js"></script>
+    -->
+    <style>
+      /* Neutral unopinionated baseline — customize per STYLE_GUIDE.md and brief.md */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body,
+      #root {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000000;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      #root {
+        position: relative;
+      }
+
+      .clip {
+        position: absolute;
+      }
+
+      #screen-video {
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: contain;
+        z-index: 10;
+      }
+
+      #webcam-video {
+        right: 40px;
+        bottom: 40px;
+        width: 320px;
+        height: 180px;
+        object-fit: cover;
+        z-index: 20;
+      }
+
+      #webcam-video.full-frame {
+        inset: 0;
+        right: auto;
+        bottom: auto;
+        width: 1920px;
+        height: 1080px;
+        z-index: 10;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="{{COMPOSITION_ID}}"
+      data-start="0"
+      data-duration="{{DURATION}}"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Swap voice_clean.wav -> final_mix.wav after Step 5 (tools/audio_mix.py),
+           and screen.mp4/webcam.mp4 -> screen_cut.mp4/webcam_cut.mp4 after Step 4 (tools/cut.py) -->
+{{MEDIA_CLIPS}}
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["{{COMPOSITION_ID}}"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
